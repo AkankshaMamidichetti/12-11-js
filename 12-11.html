@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  *{
+    text-align: center;
+  }
+  .container{
+    width:150px;
+    height: 200px;
+    border: 2px solid;
+    text-align:  center;
+
+  }
+</style>
+<body>
+    <!-- 1️⃣ Which method returns an element with a specific ID?
+ a) getElementsById()
+ b) getElementById()
+ c) querySelectorAll()
+ d) getById()
+ answer: b -->
+
+
+
+<!-- 
+ 2️⃣ What is the output type of getElementsByClassName()?
+ a) Array
+ b) NodeList
+ c) HTMLCollection
+ d) Object
+ answer: a -->
+
+<!-- 3️⃣ What’s the main difference between querySelector() and querySelectorAll()?
+ a) One uses ID, another uses class
+ b) One returns a single element, another returns multiple
+ c) Both return arrays
+ answer: b -->
+
+<!-- 
+ 4️⃣ Which property returns only visible text of an element?
+ a) innerText
+ b) textContent
+ c) innerHTML
+ answer: a -->
+
+
+
+ <!-- 5️⃣ Which property allows reading and writing HTML tags inside an element?
+ a) innerText
+ b) textContent
+ c) innerHTML
+ answer: a -->
+
+ <!-- 6️⃣ Which method is used to add a new child element to a parent?
+ a) addChild()
+ b) appendChild()
+ c) pushChild()
+ answer: b -->
+
+ <!-- 7️⃣ Which method removes an existing child node from a parent?
+ a) deleteChild()
+ b) removeChild()
+ c) clearChild()
+ answer:b -->
+
+
+ <!-- 8️⃣ What’s the difference between appendChild() and append()?
+ a) appendChild() adds multiple nodes, append() adds one
+ b) appendChild() adds one node, append() can add text or multiple nodes
+ answer:b -->
+
+
+ <!-- 9️⃣ What is returned by document.getElementsByTagName('p')?
+ a) The first <p> element
+ b) A collection of all <p> elements
+ c) The last <p> 
+    answer:b -->
+
+    <!-- 10️⃣ Which property is faster when reading large text content (ignores CSS)?
+ a) innerText
+ b) textContent
+answer: b -->
+
+
+<!-- <div id="test">Hello <b>World</b></div>
+<script>
+  console.log(document.getElementById("test").innerText);
+  console.log(document.getElementById("test").innerHTML);
+</script>
+output:
+Hello World
+ Hello <b>World</b> -->
+
+
+
+ <!-- <p class="msg">Hi</p>
+<script>
+  const msg = document.getElementsByClassName("msg");
+  console.log(msg[0].textContent);
+</script>
+output: Hi -->
+
+<!-- <ul id="list"><li>One</li></ul>
+<script>
+  const ul = document.getElementById("list");
+  const li = document.createElement("li");
+  li.innerText = "Two";
+  ul.appendChild(li);
+  console.log(ul.innerHTML);
+</script>
+output: <li>One</li><li>Two</li> -->
+
+
+<!-- <div id="demo">Text</div>
+<script>
+  document.querySelector("#demo").append(" JS");
+  console.log(document.getElementById("demo").textContent);
+</script>
+output:Text JS -->
+
+
+<!-- <ul id="items">
+  <li>Apple</li>
+  <li>Banana</li>
+</ul>
+<script>
+  const list = document.getElementById("items");
+  list.removeChild(list.firstElementChild);
+  console.log(list.innerText);
+</script>
+
+output: Banana -->
+
+<!-- ----------------------------------------------------------------------------------------------------- -->
+<!-- Display a list of student names inside <ul>.
+When the “Add Name” button is clicked → new <li> gets added.
+When “Remove Last” button is clicked → last <li> gets removed. -->
+
+<div class="container">
+  <ul class="list"><li>akanksha</li>
+  <li>Navya</li>
+  <li>Maduri</li></ul>
+  
+  <button onclick="add()">ADD NAME</button>
+  <button onclick="remove()">REMOVE NAME</button>
+</div>
+<script>
+   function add(){
+        const li = document.createElement("li");
+        li.textContent = "Binty"; // new name
+        document.querySelector(".list").append(li);
+   }
+   function remove(){
+        const list = document.querySelector(".list");
+    list.lastElementChild?.remove();  
+   }
+</script>
+
+
+</body>
+</html>
